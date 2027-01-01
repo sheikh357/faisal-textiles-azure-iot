@@ -4,6 +4,8 @@ A hands-on manufacturing IoT lab for a fictional textile factory. Built, tested 
 
 **Author:** Muhammad Younas Sohail · **Completed:** 1 January 2027 · **Status:** Tested and submitted; Stream Analytics stopped, Logic App disabled, and Gmail authorization revoked. Resource-group deletion is not yet verified.
 
+[LinkedIn project showcase](https://www.linkedin.com/feed/update/urn:li:activity:7544805793175617537/) · [Author's GitHub portfolio](https://github.com/sheikh357#featured-work)
+
 ## Results at a glance
 
 | Experiment | Observed result |
