@@ -1,0 +1,8 @@
+[
+{"deviceId":"loom-01","temperature":30.170635907348036,"humidity":60.371434938886026,"EventEnqueuedUtcTime":"2027-01-01T13:16:24.6050000Z"},
+{"deviceId":"loom-01","temperature":31.32478969261339,"humidity":73.86446384053858,"EventEnqueuedUtcTime":"2027-01-01T13:20:10.5760000Z"},
+{"deviceId":"loom-02","temperature":35.5,"humidity":65.79005157002597,"EventEnqueuedUtcTime":"2027-01-01T13:17:00.4920000Z"},
+{"deviceId":"loom-02","temperature":30.803280895154863,"humidity":62.698428546919764,"EventEnqueuedUtcTime":"2027-01-01T13:18:00.5680000Z"},
+{"deviceId":"loom-02","temperature":35.5,"humidity":69.95988171536911,"EventEnqueuedUtcTime":"2027-01-01T13:18:30.5580000Z"},
+{"deviceId":"loom-02","temperature":35.5,"humidity":76.90973887374739,"EventEnqueuedUtcTime":"2027-01-01T13:21:10.5740000Z"}
+]
