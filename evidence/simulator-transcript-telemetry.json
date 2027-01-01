@@ -1,0 +1,142 @@
+[
+  {
+    "messageId": 1,
+    "deviceId": "loom-01",
+    "temperature": 27.457635799126223,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 2,
+    "deviceId": "loom-01",
+    "temperature": 30.170635907348036,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 3,
+    "deviceId": "loom-01",
+    "temperature": 25.796913238557806,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 4,
+    "deviceId": "loom-01",
+    "temperature": 23.951890014697252,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 5,
+    "deviceId": "loom-01",
+    "temperature": 20.83022539984349,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 6,
+    "deviceId": "loom-01",
+    "temperature": 28.211166385624978,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 7,
+    "deviceId": "loom-01",
+    "temperature": 29.884859133575564,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 8,
+    "deviceId": "loom-01",
+    "temperature": 31.32478969261339,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 9,
+    "deviceId": "loom-01",
+    "temperature": 27.98334415142188,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 10,
+    "deviceId": "loom-01",
+    "temperature": 26.545049984460015,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 1,
+    "deviceId": "loom-02",
+    "temperature": 28.465910669562724,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 2,
+    "deviceId": "loom-02",
+    "temperature": 29.409748790645704,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 3,
+    "deviceId": "loom-02",
+    "temperature": 35.5,
+    "simulated": true,
+    "testOverheat": true
+  },
+  {
+    "messageId": 4,
+    "deviceId": "loom-02",
+    "temperature": 21.914730977232498,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 5,
+    "deviceId": "loom-02",
+    "temperature": 30.803280895154863,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 6,
+    "deviceId": "loom-02",
+    "temperature": 35.5,
+    "simulated": true,
+    "testOverheat": true
+  },
+  {
+    "messageId": 7,
+    "deviceId": "loom-02",
+    "temperature": 28.23861567931523,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 8,
+    "deviceId": "loom-02",
+    "temperature": 22.491869767509847,
+    "simulated": true,
+    "testOverheat": false
+  },
+  {
+    "messageId": 9,
+    "deviceId": "loom-02",
+    "temperature": 35.5,
+    "simulated": true,
+    "testOverheat": true
+  },
+  {
+    "messageId": 10,
+    "deviceId": "loom-02",
+    "temperature": 20.075669843513335,
+    "simulated": true,
+    "testOverheat": false
+  }
+]
