@@ -1,0 +1,19 @@
+digraph Architecture {
+ graph [rankdir=TB, bgcolor="white", fontname="DejaVu Sans", fontsize=19, labelloc=t, label="Faisal Textiles | Machine health monitoring\nAzure Project 04 — simulated factory", pad=0.20, nodesep=0.45, ranksep=0.5, splines=polyline];
+ node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, penwidth=1.3, color="#527489", fontcolor="#153047", fillcolor="#EFF6FC", margin="0.18,0.12"];
+ edge [color="#54728A", penwidth=1.5, arrowsize=0.7, fontname="DejaVu Sans", fontsize=10, fontcolor="#40586C"];
+ loom1[label="loom-01\nBME280 simulator"]; loom2[label="loom-02\nControlled overheating test"]; 
+ hub[label="Azure IoT Hub • UAE North\niot-younas-faisal\nF1 • separate device keys"];
+ asa[label="Azure Stream Analytics • Sweden Central\nasa-younas-machine-health\nStandardV2 • 1 SU V2",fillcolor="#DDEEFF",color="#357DB2"];
+ raw[label="Blob Storage • UAE North\nraw / all readings\nDate/time folders",fillcolor="#E8F5F0",color="#5A977F"];
+ alerts[label="Blob Storage • UAE North\nalerts / readings > 30°C\nRoot-level append blobs",fillcolor="#FFF1E9",color="#C47E52"];
+ cosmos[label="Cosmos DB • Sweden Central\nfactory / machine-avg\n/deviceId • 400 RU/s",fillcolor="#E8F5F0",color="#5A977F"];
+ logic[label="Logic App • UAE North\nManaged identity: blob reader\nConsumption • Gmail connector",fillcolor="#F1EEFC",color="#8C78B5"];
+ monitor[label="Azure Monitor\nQuota warning > 6,400\nAction group email",fillcolor="#F1EEFC",color="#8C78B5"];
+ gmail[label="Maintenance inbox\nOverheating email\nBlob name in subject",fillcolor="#FFF1E9",color="#C47E52"];
+ {rank=same;loom1;loom2;}
+ {rank=same;hub;monitor;}
+ {rank=same;raw;alerts;cosmos;}
+ loom1 -> hub; loom2 -> hub; hub -> asa [label="JSON • $Default"]; hub -> monitor [style=dashed,label="Quota metric"];
+ asa -> raw [label="Archive all"]; asa -> alerts [label="Filter > 30°C"]; asa -> cosmos [label="1-minute aggregates"]; alerts -> logic [label="Blob add / modify"]; logic -> gmail [label="Send email"];
+}
