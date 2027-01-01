@@ -1,0 +1,14 @@
+[
+    {
+        "deviceId": "loom-01",
+        "windows": 7,
+        "totalReadings": 10,
+        "peakTemperature": 31.32478969261339
+    },
+    {
+        "deviceId": "loom-02",
+        "windows": 8,
+        "totalReadings": 10,
+        "peakTemperature": 35.5
+    }
+]
