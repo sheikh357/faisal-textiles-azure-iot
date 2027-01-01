@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*client_secret*
+*connection-string*
+*connection_string*
+*credentials*
+*.pem
+*.key
+*.pfx
+node_modules/
+__pycache__/
+.azure/
